@@ -1,6 +1,6 @@
 # La Peste Blanca F.C.
 
-Página del equipo: https://julievang12.github.io/lapesteblanca/
+Página del equipo: https://lapesteblancafc.github.io/
 
 ## Cómo se actualiza
 - Los datos (partidos, goles, tarjetas, planteles, títulos) están en `src/data.py`.
